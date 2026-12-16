@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+
+# Данные (большие и генерируемые)
+data/raw/
+data/processed_v8/
+data/processed_v9/
+data/processed_v9_ignore/
+data/processed_v9_smoke/
+
+# Веса
+models/checkpoints/*.pth
+models/checkpoints/*.pt
+
+# Результаты экспериментов
+outputs/
+results/
+reports/
+
+# Логи и временные файлы
+*.log
+*.tmp

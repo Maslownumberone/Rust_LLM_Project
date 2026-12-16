@@ -1,0 +1,12 @@
+# Основной пайплайн
+torch>=2.2
+torchvision>=0.17
+segmentation-models-pytorch>=0.3.4
+numpy>=1.26,<3
+Pillow>=10.0
+tqdm>=4.66
+
+# Анализ и старые скрипты
+matplotlib>=3.8
+pandas>=2.1
+scipy>=1.11
